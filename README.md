@@ -110,4 +110,5 @@ Full Stack Web Developer
 
 ## License
 
-An open-source license has not yet been added to this repository.
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
